@@ -1,5 +1,7 @@
-Hi! it's me, Isra (aka Alter)
+<h3>Hi! it's me, Isra (aka alter)</h3>
 
-i've been developing stuff for quite a bit now and i like to consider myself a generalist, with a huge focus on gamedev. I've used Unity, GameMaker and Godot for this, being Godot my current engine of choice. I also like to create solutions for needs other than entertaining, so i'm decently familiar with languages such as Python, Java, Javascript, C# and C/C++.
+i've been developing stuff for quite a bit now and i like to consider myself a generalist, with a huge focus on <i>gamedev</i>. I've used <b>Unity</b>, <b>GameMaker</b> and <b>Godot</b> for this, being Godot my current engine of choice. I also like to create solutions for needs other than entertaining, so i'm decently familiar with languages such as <b>Python, Java, Javascript, C# and C/C++.</b>
 
-also, you may have noticed that i don't have an AI generated presentation bs, that is not because i hate AI, but because i hate emojis
+i've been learning a lot about web development recently! <strike>(mostly against my own will)</strike>
+
+> i also kinda hate emojis, especially in code
