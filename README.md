@@ -1,7 +1,13 @@
-<h3>Hi! it's me, Isra (aka alter)</h3>
+<h3>Hi! I'm Isra (aka alter)</h3>
 
-i've been developing stuff for quite a bit now and i like to consider myself a generalist, with a huge focus on <i>gamedev</i>. I've used <b>Unity</b>, <b>GameMaker</b> and <b>Godot</b> for this, being Godot my current engine of choice. I also like to create solutions for needs other than entertaining, so i'm decently familiar with languages such as <b>Python, Java, Javascript, C# and C/C++.</b>
+I'm a generalist developer with a strong focus on <i>game development</i>, using engines such as <b>Unity</b>, <b>GameMaker</b> and <b>Godot</b>, with Godot being my current engine of choice.
 
-i've been learning a lot about web development recently! <strike>(mostly against my own will)</strike>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="48" height="48" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/godot/godot-original.svg" width="48" height="48" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blender/blender-original.svg" width="48" height="48" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="48" height="48" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="48" height="48" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="48" height="48" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="48" height="48" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="48" height="48" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="48" height="48" />
 
-> i also kinda hate emojis, especially in code
+I'm also experienced building tools and utilities across <b>Python, Java, JavaScript, C# and C/C++.</b>
+
+My college experience includes collaborative work, web development, simple microcontroller programming, low-level understanding of computers, and some IoT.
+
+<!--Beyond code, I also make art and other creative stuff. You can check it out at my <a href="https://alterwalrus.github.io">personal website</a>.-->
+
+> Currently working on: <b>Nine to Never</b>, don't forget to <a href="https://store.steampowered.com/app/4481070/Nine_to_Never/">wishlist</a> on steam!
