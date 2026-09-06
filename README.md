@@ -8,7 +8,7 @@ I'm also experienced building tools and utilities across <b>Python, Java, JavaSc
 
 My college experience includes collaborative work, web development, simple microcontroller programming, low-level understanding of computers, and some IoT.
 
-Wanna get in touch? send me an email at <b>alterdev.duck</b>!
+Wanna get in touch? send me an email at <b>alterdev@duck.com</b>!
 <!--Beyond code, I also make art and other creative stuff. You can check it out at my <a href="https://alterwalrus.github.io">personal website</a>.-->
 
 > Currently working on: <b>Nine to Never</b>, don't forget to <a href="https://store.steampowered.com/app/4481070/Nine_to_Never/">wishlist</a> on steam!
